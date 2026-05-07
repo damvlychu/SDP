@@ -1,4 +1,4 @@
-package nl.saxion.sdp.streams;
+package nl.saxion.sdp.exercises.week2.exe2.src.nl.saxion.sdp.streams;
 
 import java.util.Arrays;
 
@@ -11,7 +11,11 @@ public class Exercise7 {
     }
 
     public static String[] getWordsStartingWith(char letter, String input) {
-        //todo: your implementation here
-        return null;
+
+        String let = String.valueOf(letter);
+
+        return Arrays.stream(input.split("\\s+"))
+                .filter(word -> word.startsWith(let))
+                .toArray(String[]::new);
     }
 }

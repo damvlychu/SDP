@@ -1,4 +1,4 @@
-package nl.saxion.sdp.streams;
+package nl.saxion.sdp.exercises.week2.exe2.src.nl.saxion.sdp.streams;
 
 import java.util.Arrays;
 import java.util.List;
@@ -13,11 +13,11 @@ public class Exercise1 {
         exercise(list);
     }
 
-    private void exercise(List<String> list) {
+    private int exercise(List<String> list) {
         //TODO Count the number of letters for all strings starting with a "t"
         //     using a 'normal' for loop
-        int total = 0;
         //TODO code here
-        System.out.println(total);
+        return list.stream().filter(t -> t.startsWith("t")).mapToInt(String::length).sum();
+
     }
 }

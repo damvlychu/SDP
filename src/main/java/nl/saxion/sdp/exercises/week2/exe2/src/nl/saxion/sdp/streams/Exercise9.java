@@ -1,4 +1,4 @@
-package nl.saxion.sdp.streams;
+package nl.saxion.sdp.exercises.week2.exe2.src.nl.saxion.sdp.streams;
 
 import java.util.Arrays;
 
@@ -14,7 +14,8 @@ public class Exercise9 {
 
     public static int[] countWordsStartingWith(char letter, String input) {
         //todo: your implementation here
-        return null;
+        String l = letter + "";
+        return Arrays.stream(input.split("\\s+")).filter(t -> t.startsWith(l)).filter(t -> !t.equals(" ")).mapToInt(String::length).toArray();
     }
 }
 

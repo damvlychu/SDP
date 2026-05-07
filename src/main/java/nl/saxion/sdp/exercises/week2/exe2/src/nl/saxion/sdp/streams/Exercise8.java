@@ -1,4 +1,6 @@
-package nl.saxion.sdp.streams;
+package nl.saxion.sdp.exercises.week2.exe2.src.nl.saxion.sdp.streams;
+
+import java.util.Arrays;
 
 public class Exercise8 {
     /** helper function to compare doubles **/
@@ -16,7 +18,7 @@ public class Exercise8 {
 
     public static double calculateAverageWordLength(String input) {
         //todo: your implementation here
-        return -1;
+        return Arrays.stream(input.split(" ")).mapToDouble(String::length).average().getAsDouble();
     }
 }
 

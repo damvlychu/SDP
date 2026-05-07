@@ -1,4 +1,7 @@
-package nl.saxion.sdp.streams;
+package nl.saxion.sdp.exercises.week2.exe2.src.nl.saxion.sdp.streams;
+
+import java.util.ArrayList;
+import java.util.Arrays;
 
 public class Exercise6 {
     public static void main(String[] args) {
@@ -9,6 +12,6 @@ public class Exercise6 {
 
     public static int countLetters(String input) {
         //todo: Implement the functionality using streams.
-        return -1;
+        return Arrays.stream(input.split("")).filter(t -> !t.equals(" ")).mapToInt(String::length).sum();
     }
 }

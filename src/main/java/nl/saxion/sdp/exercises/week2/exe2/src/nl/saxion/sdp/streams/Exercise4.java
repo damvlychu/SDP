@@ -1,4 +1,4 @@
-package nl.saxion.sdp.streams;
+package nl.saxion.sdp.exercises.week2.exe2.src.nl.saxion.sdp.streams;
 
 import java.util.Arrays;
 import java.util.List;
@@ -13,11 +13,9 @@ public class Exercise4 {
         exercise(list);
     }
 
-    private void exercise(List<String> list) {
+    public static double exercise(List<String> list) {
         //TODO Count all words with an even number of letters
-        System.out.println(
-                list.stream()
-                //TODO code here
-        );
+
+        return list.stream().filter(t -> t.length() % 2 == 0).count();
     }
 }
