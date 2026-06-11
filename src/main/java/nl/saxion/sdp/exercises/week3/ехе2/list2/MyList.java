@@ -1,4 +1,4 @@
-package nl.saxion.sdp.exercises.list2;
+package nl.saxion.sdp.exercises.week3.ехе2.list2;
 
 /**
  * Simple List interface defining just a few of the operations available in the

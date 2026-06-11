@@ -1,8 +1,8 @@
-package nl.saxion.sdp.exercises.week4.exe1;
+package nl.saxion.sdp.exercises.week4.exe2;
 
 import java.io.Serializable;
 
-public class Teacher extends Person {
+public class Teacher extends Person implements Serializable {
     private String code;
     private String title;
 
@@ -12,6 +12,21 @@ public class Teacher extends Person {
         this.title = title;
     }
 
+    public void setCode(String code) {
+        this.code = code;
+    }
+
+    public void setTitle(String title) {
+        this.title = title;
+    }
+
+    public String getCode() {
+        return code;
+    }
+
+    public String getTitle() {
+        return title;
+    }
 
     @Override
     public String toString() {

@@ -11,7 +11,7 @@ public class DayForecast implements Serializable {
     private double temperature;
     private String condition;
 
-    public DayForcast() {}
+    public DayForecast() {}
 
     public String getDay() {
         return day;
@@ -21,7 +21,7 @@ public class DayForecast implements Serializable {
         return location;
     }
 
-    public String getTemperature() {
+    public double getTemperature() {
         return temperature;
     }
 

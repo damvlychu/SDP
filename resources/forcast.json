@@ -1,0 +1,120 @@
+[
+  {
+    "location": "San Francisco",
+    "forecast": [
+      {
+        "day": "Monday",
+        "temperature": 20.5,
+        "condition": "Sunny"
+      },
+      {
+        "day": "Tuesday",
+        "temperature": 18.3,
+        "condition": "Cloudy"
+      },
+      {
+        "day": "Wednesday",
+        "temperature": 19.4,
+        "condition": "Partly Cloudy"
+      },
+      {
+        "day": "Thursday",
+        "temperature": 21.0,
+        "condition": "Sunny"
+      },
+      {
+        "day": "Friday",
+        "temperature": 22.8,
+        "condition": "Sunny"
+      },
+      {
+        "day": "Saturday",
+        "temperature": 23.1,
+        "condition": "Partly Cloudy"
+      },
+      {
+        "day": "Sunday",
+        "temperature": 18.0,
+        "condition": "Rainy"
+      }
+    ]
+  },
+  {
+    "location": "New York",
+    "forecast": [
+      {
+        "day": "Monday",
+        "temperature": 10.5,
+        "condition": "Cloudy"
+      },
+      {
+        "day": "Tuesday",
+        "temperature": 12.3,
+        "condition": "Rainy"
+      },
+      {
+        "day": "Wednesday",
+        "temperature": 22.3,
+        "condition": "Partly Cloudy"
+      },
+      {
+        "day": "Thursday",
+        "temperature": 19.0,
+        "condition": "Sunny"
+      },
+      {
+        "day": "Friday",
+        "temperature": 19.8,
+        "condition": "Rainy"
+      },
+      {
+        "day": "Saturday",
+        "temperature": 22.2,
+        "condition": "Rainy"
+      },
+      {
+        "day": "Sunday",
+        "temperature": 18.0,
+        "condition": "Partly Cloudy"
+      }        ]
+  },
+  {
+    "location": "Miami",
+    "forecast": [
+      {
+        "day": "Monday",
+        "temperature": 25.5,
+        "condition": "Sunny"
+      },
+      {
+        "day": "Tuesday",
+        "temperature": 26.3,
+        "condition": "Sunny"
+      },
+      {
+        "day": "Wednesday",
+        "temperature": 30.4,
+        "condition": "Sunny"
+      },
+      {
+        "day": "Thursday",
+        "temperature": 34,
+        "condition": "Sunny"
+      },
+      {
+        "day": "Friday",
+        "temperature": 31.3,
+        "condition": "Sunny"
+      },
+      {
+        "day": "Saturday",
+        "temperature": 29.8,
+        "condition": "Partly Cloudy"
+      },
+      {
+        "day": "Sunday",
+        "temperature": 34.4,
+        "condition": "Sunny"
+      }        ]
+  }
+]
