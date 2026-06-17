@@ -1,4 +1,4 @@
-package nl.saxion.exercise;
+package nl.saxion.sdp.advanced_streams.src.nl.saxion.exercise;
 
 import java.util.ArrayList;
 import java.util.List;
