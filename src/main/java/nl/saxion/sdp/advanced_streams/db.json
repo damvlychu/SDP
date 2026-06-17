@@ -1,0 +1,64 @@
+{
+  "persons": [
+    {
+      "id": "f76c66c5-6998-442f-a848-2a736b89264e",
+      "firstname": "Anya",
+      "lastname": "Prince"
+    },
+    {
+      "id": "9a5c7ff3-77e3-4114-8766-e69217457f34",
+      "firstname": "Milton",
+      "lastname": " Austin"
+    },
+    {
+      "id": "b26d81fe-02b9-4b52-ae6c-ab50fdaa2105",
+      "firstname": "Valentin",
+      "lastname": " Finley"
+    }
+  ],
+  "movies": [
+    {
+      "name": "The Fairylogue and Radio-Plays",
+      "duration": 120
+    },
+    {
+      "name": "Germinal; or, The Toll of Labor",
+      "duration": 150
+    },
+    {
+      "name": "Atlantis",
+      "duration": 121
+    },
+    {
+      "name": "Les Miserables, Part 2: Fantine",
+      "duration": 300
+    }
+  ],
+  "rentals": [
+    {
+      "@id": 1,
+      "person": "f76c66c5-6998-442f-a848-2a736b89264e",
+      "movies": [
+        "The Fairylogue and Radio-Plays"
+      ],
+      "date": 1606623800000
+    },
+    {
+      "@id": 2,
+      "person": "9a5c7ff3-77e3-4114-8766-e69217457f34",
+      "movies": [
+        "Atlantis",
+        "Les Miserables, Part 2: Fantine"
+      ],
+      "date": 1609714800000
+    },
+    {
+      "@id": 3,
+      "person": "b26d81fe-02b9-4b52-ae6c-ab50fdaa2105",
+      "movies": [
+        "Germinal; or, The Toll of Labor"
+      ],
+      "date": 1609623800000
+    }
+  ]
+}
